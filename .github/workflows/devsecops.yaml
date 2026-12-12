@@ -2,14 +2,14 @@ name: AWS DevSecOps Pipeline
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "master" ]
 
 jobs:
   build-and-secure:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: ousl-project # Routes all run steps into your subfolder
+    #defaults:
+      #run:
+        #working-directory: ousl-project # Routes all run steps into your subfolder
           
     steps:
       - name: Checkout Code
