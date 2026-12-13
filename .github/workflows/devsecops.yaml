@@ -56,6 +56,9 @@ jobs:
           ECR_REGISTRY: ${{ steps.login-ecr.outputs.registry }}
         run: |
           docker tag student-management-api:${{ github.sha }} $ECR_REGISTRY/student-management-api:${{ github.sha }}
+          docker tag student-management-api:${{ github.sha }} $ECR_REGISTRY/student-management-api:latest
+          
           docker push $ECR_REGISTRY/student-management-api:${{ github.sha }}
+          docker push $ECR_REGISTRY/student-management-api:latest
         
           
