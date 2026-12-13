@@ -3,7 +3,7 @@ spring:
     name: student-management
 
   datasource:
-    url: ${DB_URL:sm-postgres-db.cf8icm08kvnm.ap-southeast-2.rds.amazonaws.com:5432/studentdb}
+    url: ${DB_URL:jdbc:postgresql://sm-postgres-db.cf8icm08kvnm.ap-southeast-2.rds.amazonaws.com:5432/studentdb}
     username: ${DB_USERNAME:postgres}
     password: ${DB_PASSWORD:studentManagementOUSL2026!}
     driver-class-name: org.postgresql.Driver
